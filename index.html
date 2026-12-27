@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAXX PANDA APP</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101322;color:white;font-family:Arial}
+header{background:#191f35;padding:25px;text-align:center;border-bottom:2px solid #7c5cff}
+.logo{font-size:30px;font-weight:bold;color:#a78bfa}
+header p{color:#bbb}
+h2{padding:0 15px;color:#a78bfa}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:15px}
+.card{background:#252943;border-radius:15px;padding:20px 10px;text-align:center;border:1px solid #39466a}
+.emoji{font-size:35px}
+.card h3{margin:12px 0}
+button{background:#8058ff;color:white;border:0;padding:11px 18px;border-radius:9px;font-weight:bold}
+.info{margin:15px;padding:18px;background:#252943;border-radius:15px;text-align:center}
+footer{text-align:center;padding:25px;color:#aaa}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🐼 MAXX PANDA</div>
+<p>Gaming • Chat • Shopping • Rewards</p>
+</header>
+
+<h2>🔥 Welcome to MAXX PANDA</h2>
+<h2>🎮 Gaming Zone</h2>
+
+<div class="grid">
+<div class="card"><div class="emoji">🎮</div><h3>BGMI</h3><button onclick="openGame('BGMI')">EXPLORE</button></div>
+<div class="card"><div class="emoji">🔥</div><h3>Free Fire</h3><button onclick="openGame('Free Fire')">EXPLORE</button></div>
+<div class="card"><div class="emoji">🏎️</div><h3>Car Racing</h3><button onclick="openGame('Car Racing')">EXPLORE</button></div>
+<div class="card"><div class="emoji">🏍️</div><h3>Bike Racing</h3><button onclick="openGame('Bike Racing')">EXPLORE</button></div>
+<div class="card"><div class="emoji">🎲</div><h3>Ludo</h3><button onclick="openGame('Ludo')">EXPLORE</button></div>
+</div>
+
+<h2>🌟 More Features</h2>
+<div class="grid">
+<div class="card"><div class="emoji">💬</div><h3>Chat</h3><button onclick="soon('Chat')">OPEN</button></div>
+<div class="card"><div class="emoji">🛍️</div><h3>Shopping</h3><button onclick="soon('Shopping')">OPEN</button></div>
+<div class="card"><div class="emoji">🏆</div><h3>Rewards</h3><button onclick="soon('Rewards')">OPEN</button></div>
+</div>
+
+<div class="info">
+<h2>🐼 About MAXX PANDA</h2>
+<p>Your Gaming and Entertainment World!</p>
+</div>
+
+<footer>© 2026 MAXX PANDA APP</footer>
+
+<script>
+function openGame(name){
+alert(name+" Gaming Zone Coming Soon!");
+}
+function soon(name){
+alert(name+" Feature Coming Soon!");
+}
+</script>
+</body>
+</html>
